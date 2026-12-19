@@ -68,7 +68,7 @@ jobs:
         env:
           WAIT_FOR_WORKFLOWS_OUTCOME: ${{ steps.e2e-1.outcome }}
 
-      - uses: int128/rerun-workflows-action@f691f1b4f203ad1b3f41ec95c81f2a2308220edd # v1.19.0
+      - uses: int128/rerun-workflows-action@827a13259df1314513af74d96ce500d384fcc7cf # v1.21.0
 
       - id: e2e-2
         name: Run int128/wait-for-workflows-action (#2)
